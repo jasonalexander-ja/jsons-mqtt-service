@@ -1,0 +1,13 @@
+[package]
+name = "jsons-mqtt-service"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mosquitto-rs = "0.11.2"
+tokio = { version = "1", default-features = false, features = [ "rt-multi-thread", "macros" ] }
+serde_json = "1"
+serde = { version = "1", default-features = false, features = [ "derive" ] }
+reqwest = { version = "0.12", features = ["json"] }
+log = "0.4"
+colog = "1.4"
