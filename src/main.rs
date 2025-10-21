@@ -64,7 +64,8 @@ async fn handle_discord_message(payload: Vec<u8>) {
     }
     let asm = Assembly {
         og_notation,
-        listing: content.replace("```", "")
+        listing: content.replace("```asm", "")
+            .replace("```", "")
             .trim()
             .to_owned()
     };
